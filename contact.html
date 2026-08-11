@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carlos Barber Shop | Contacto</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="franja-poste" aria-hidden="true"></div>
+
+  <header class="encabezado">
+    <nav class="barra-nav" aria-label="Navegación principal">
+      <a href="index.html" class="logo">
+        <span class="icono-navaja" aria-hidden="true">&#9986;</span>
+        Carlos <span>Barber</span> Shop
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+      <ul class="nav-lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html" aria-current="page">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 3.5rem 1.2rem;">
+      <h1>Reserva tu cita</h1>
+      <p>Escríbenos y te confirmamos disponibilidad el mismo día.</p>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-horario">
+      <h2 id="titulo-horario" class="titulo-seccion">Horario de atención</h2>
+      <div class="tabla-envoltorio">
+        <table class="tabla-horarios">
+          <caption>Días y horas en que abrimos el local</caption>
+          <thead>
+            <tr>
+              <th scope="col">Día</th>
+              <th scope="col">Mañana</th>
+              <th scope="col">Tarde</th>
+              <th scope="col">Estado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Lunes</th>
+              <td>9:00 am – 12:00 pm</td>
+              <td>2:00 pm – 7:00 pm</td>
+              <td>Abierto</td>
+            </tr>
+            <tr>
+              <th scope="row">Martes</th>
+              <td>9:00 am – 12:00 pm</td>
+              <td>2:00 pm – 7:00 pm</td>
+              <td>Abierto</td>
+            </tr>
+            <tr>
+              <th scope="row">Miércoles</th>
+              <td>9:00 am – 12:00 pm</td>
+              <td>2:00 pm – 7:00 pm</td>
+              <td>Abierto</td>
+            </tr>
+            <tr>
+              <th scope="row">Jueves</th>
+              <td>9:00 am – 12:00 pm</td>
+              <td>2:00 pm – 7:00 pm</td>
+              <td>Abierto</td>
+            </tr>
+            <tr>
+              <th scope="row">Viernes</th>
+              <td>9:00 am – 12:00 pm</td>
+              <td>2:00 pm – 8:00 pm</td>
+              <td>Abierto</td>
+            </tr>
+            <tr>
+              <th scope="row">Sábado</th>
+              <td>8:00 am – 12:00 pm</td>
+              <td>1:00 pm – 6:00 pm</td>
+              <td>Abierto</td>
+            </tr>
+            <tr>
+              <th scope="row">Domingo</th>
+              <td>—</td>
+              <td>—</td>
+              <td>Cerrado</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="seccion seccion-alterna" aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario" class="titulo-seccion">Envíanos un mensaje</h2>
+      <p class="subtitulo-seccion">Todos los campos son obligatorios</p>
+
+      <form id="form-contacto" class="formulario" novalidate>
+        <div class="campo">
+          <label for="nombre">Nombre completo *</label>
+          <input type="text" id="nombre" name="nombre" required minlength="3" placeholder="Ej: Juan Pérez">
+          <small class="error"></small>
+        </div>
+
+        <div class="campo">
+          <label for="correo">Correo electrónico *</label>
+          <input type="email" id="correo" name="correo" required placeholder="tucorreo@ejemplo.com">
+          <small class="error"></small>
+        </div>
+
+        <div class="campo">
+          <label for="telefono">Teléfono (opcional)</label>
+          <input type="tel" id="telefono" name="telefono" placeholder="809-000-0000">
+          <small class="error"></small>
+        </div>
+
+        <div class="campo">
+          <label for="servicio">Servicio de interés *</label>
+          <select id="servicio" name="servicio" required>
+            <option value="">Selecciona una opción</option>
+            <option value="corte">Corte de cabello</option>
+            <option value="barba">Arreglo de barba</option>
+            <option value="afeitado">Afeitado con navaja</option>
+            <option value="combo">Combo corte + barba</option>
+            <option value="otro">Otro</option>
+          </select>
+          <small class="error"></small>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Mensaje *</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required minlength="10"
+                    placeholder="Cuéntanos qué día y hora te gustaría venir..."></textarea>
+          <small class="error"></small>
+        </div>
+
+        <button type="submit" class="boton">Enviar mensaje</button>
+        <div id="mensaje-envio" role="status"></div>
+      </form>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-ubicacion">
+      <h2 id="titulo-ubicacion" class="titulo-seccion">Dónde estamos</h2>
+      <div class="info-contacto-grid">
+       <div>
+          <p><strong>Dirección:</strong> C/ Paseo de los estudiantes #03, Galvan - Prov. Bahoruco.</p>
+          <p><strong>Teléfono:</strong> 829-849-2210</p>
+          <p><strong>Correo:</strong> contacto@carlosbarbershop.com</p>
+          <p><strong>Instagram:</strong> @carlos_barber__1</p>
+        </div>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d2467.8564848826372!2d-71.33839934516519!3d18.508005427651995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sdo!4v1786488587941!5m2!1ses-419!2sdo" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+          title="Mapa de ubicación de la barbería" loading="lazy"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="redes">
+      <a href="#" aria-label="Instagram de la barbería">IG</a>
+      <a href="#" aria-label="Facebook de la barbería">FB</a>
+      <a href="#" aria-label="WhatsApp de la barbería">WA</a>
+    </div>
+    <p>&copy; 2026 Carlos Barber Shop — Proyecto académico de Carlos Marcelino Feliz Jimenez.</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<!-- DTD - Estructura válida para datos.xml (catálogo de Barbería El Andén) -->
+
+<!ELEMENT catalogo (item+)>
+
+<!ELEMENT item (nombre, categoria, descripcion, precio, duracion, imagen)>
+<!ATTLIST item id ID #REQUIRED>
+
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT categoria (#PCDATA)>
+<!ELEMENT descripcion (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT duracion (#PCDATA)>
+<!ELEMENT imagen (#PCDATA)>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carlos Barber Shop | Nosotros</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="franja-poste" aria-hidden="true"></div>
+
+  <header class="encabezado">
+    <nav class="barra-nav" aria-label="Navegación principal">
+      <a href="index.html" class="logo">
+        <span class="icono-navaja" aria-hidden="true">&#9986;</span>
+        Carlos <span>Barber</span> Shop
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+      <ul class="nav-lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html" aria-current="page">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 3.5rem 1.2rem;">
+      <h1>Nuestra historia</h1>
+      <p>Diez años afilando navajas y construyendo confianza, un corte a la vez.</p>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-mision">
+      <div class="flex-dos-columnas">
+        <div>
+          <h2 id="titulo-mision" class="titulo-seccion" style="text-align:left;">Misión</h2>
+          <p>
+            Ofrecer un servicio de barbería honesto y de calidad, donde cada cliente
+            salga con un corte impecable y la sensación de haber pasado un buen rato,
+            no solo un trámite más del día.
+          </p>
+          <h2 class="titulo-seccion" style="text-align:left;">Visión</h2>
+          <p>
+            Ser la barbería de referencia del sector, reconocida por mantener vivas
+            las técnicas clásicas mientras se adapta a los estilos que piden las
+            nuevas generaciones.
+          </p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=700&q=60"
+               alt="Interior de la barbería con sillas clásicas y espejos">
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion-alterna" aria-labelledby="titulo-historia">
+      <h2 id="titulo-historia" class="titulo-seccion">Cómo hemos crecido</h2>
+      <ul class="linea-tiempo">
+        <li><strong>2016</strong> — Abrimos con dos sillas y muchas ganas, en un local prestado.</li>
+        <li><strong>2018</strong> — Llegó el tercer barbero y ampliamos el horario los sábados.</li>
+        <li><strong>2021</strong> — Nos mudamos al local actual, con cinco puestos de trabajo.</li>
+        <li><strong>2024</strong> — Empezamos a manejar citas y catálogo de servicios en línea.</li>
+        <li><strong>2026</strong> — Este sitio web, hecho como proyecto de la universidad.</li>
+      </ul>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-equipo">
+      <h2 id="titulo-equipo" class="titulo-seccion">El equipo</h2>
+      <p class="subtitulo-seccion">Las manos detrás de cada corte</p>
+
+      <div class="grid-equipo">
+        <div class="miembro">
+          <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?auto=format&fit=crop&w=300&q=60"
+               alt="Retrato de Andrés Peña, barbero principal">
+          <h3>Andrés Peña</h3>
+          <p>Fundador y barbero principal. Especialista en afeitado clásico.</p>
+        </div>
+
+        <div class="miembro">
+          <img src="https://images.unsplash.com/photo-1618077360395-f3068be8e001?auto=format&fit=crop&w=300&q=60"
+               alt="Retrato de Josué Ramírez, barbero">
+          <h3>Josué Ramírez</h3>
+          <p>Especialista en degradados y diseños de líneas.</p>
+        </div>
+
+        <div class="miembro">
+          <img src="https://images.unsplash.com/photo-1622296089863-eb7fc530daa8?auto=format&fit=crop&w=300&q=60"
+               alt="Retrato de Manuel Solís, barbero">
+          <h3>Manuel Solís</h3>
+          <p>Encargado de barbas y tratamientos capilares.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="redes">
+      <a href="#" aria-label="Instagram de la barbería">IG</a>
+      <a href="#" aria-label="Facebook de la barbería">FB</a>
+      <a href="#" aria-label="WhatsApp de la barbería">WA</a>
+    </div>
+    <p>&copy; 2026 Carlos Barber Shop — Proyecto académico de Carlos Marcelino Feliz Jimenez.</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>

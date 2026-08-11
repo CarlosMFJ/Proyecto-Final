@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carlos Barber Shop | Catálogo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="franja-poste" aria-hidden="true"></div>
+
+  <header class="encabezado">
+    <nav class="barra-nav" aria-label="Navegación principal">
+      <a href="index.html" class="logo">
+        <span class="icono-navaja" aria-hidden="true">&#9986;</span>
+        Carlos <span>Barber</span> Shop
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+      <ul class="nav-lista">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="padding: 3.5rem 1.2rem;">
+      <h1>Catálogo de servicios y productos</h1>
+      <p>Esta lista se genera automáticamente desde un archivo XML transformado con XSLT.</p>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-catalogo">
+      <h2 id="titulo-catalogo" class="titulo-seccion">Todo lo que ofrecemos</h2>
+      <p class="subtitulo-seccion">Explora nuestros servicios y productos, y filtra por lo que te interese</p>
+
+      <div class="filtros-catalogo">
+        <button type="button" class="filtro-categoria activo" data-categoria="todos">Todos</button>
+        <button type="button" class="filtro-categoria" data-categoria="Servicio">Servicios</button>
+        <button type="button" class="filtro-categoria" data-categoria="Producto">Productos</button>
+      </div>
+
+      <div id="catalogo-contenedor">
+        <p class="aviso-carga">Cargando catálogo desde datos.xml...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="redes">
+      <a href="#" aria-label="Instagram de la barbería">IG</a>
+      <a href="#" aria-label="Facebook de la barbería">FB</a>
+      <a href="#" aria-label="WhatsApp de la barbería">WA</a>
+    </div>
+    <p>&copy; 2026 Carlos Barber Shop — Proyecto académico de Carlos Marcelino Feliz Jimenez.</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/catalogo.js"></script>
+</body>
+</html>

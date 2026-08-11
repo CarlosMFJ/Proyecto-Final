@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="../xsl/catalogo.xsl"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+  <item id="s1">
+    <nombre>Corte Clásico</nombre>
+    <categoria>Servicio</categoria>
+    <descripcion>Corte tradicional a tijera y máquina, incluye lavado y toalla caliente.</descripcion>
+    <precio>350</precio>
+    <duracion>30 min</duracion>
+    <imagen>corte-clasico.jpg</imagen>
+  </item>
+
+  <item id="s2">
+    <nombre>Corte Fade / Degradado</nombre>
+    <categoria>Servicio</categoria>
+    <descripcion>Degradado moderno a máquina con acabado a navaja en el contorno.</descripcion>
+    <precio>400</precio>
+    <duracion>40 min</duracion>
+    <imagen>corte-fade.jpg</imagen>
+  </item>
+
+  <item id="s3">
+    <nombre>Afeitado con Navaja</nombre>
+    <categoria>Servicio</categoria>
+    <descripcion>Afeitado clásico con toalla caliente, espuma y navaja tradicional.</descripcion>
+    <precio>300</precio>
+    <duracion>25 min</duracion>
+    <imagen>afeitado-navaja.jpg</imagen>
+  </item>
+
+  <item id="s4">
+    <nombre>Arreglo de Barba</nombre>
+    <categoria>Servicio</categoria>
+    <descripcion>Perfilado y diseño de barba con máquina y navaja, incluye aceite.</descripcion>
+    <precio>250</precio>
+    <duracion>20 min</duracion>
+    <imagen>arreglo-barba.jpg</imagen>
+  </item>
+
+  <item id="s5">
+    <nombre>Combo Corte + Barba</nombre>
+    <categoria>Servicio</categoria>
+    <descripcion>Paquete completo de corte de cabello más arreglo de barba con descuento.</descripcion>
+    <precio>550</precio>
+    <duracion>55 min</duracion>
+    <imagen>combo-corte-barba.jpg</imagen>
+  </item>
+
+  <item id="s6">
+    <nombre>Coloración y Mechas</nombre>
+    <categoria>Servicio</categoria>
+    <descripcion>Aplicación de tinte o mechas para cabello y barba con productos profesionales.</descripcion>
+    <precio>600</precio>
+    <duracion>50 min</duracion>
+    <imagen>coloracion.jpg</imagen>
+  </item>
+
+  <item id="p1">
+    <nombre>Cera Modeladora Premium</nombre>
+    <categoria>Producto</categoria>
+    <descripcion>Cera de fijación fuerte con acabado mate, ideal para peinados de barbería.</descripcion>
+    <precio>450</precio>
+    <duracion>N/A</duracion>
+    <imagen>cera-modeladora.jpg</imagen>
+  </item>
+
+  <item id="p2">
+    <nombre>Aceite para Barba</nombre>
+    <categoria>Producto</categoria>
+    <descripcion>Aceite hidratante con aroma a madera, suaviza y da brillo a la barba.</descripcion>
+    <precio>380</precio>
+    <duracion>N/A</duracion>
+    <imagen>aceite-barba.jpg</imagen>
+  </item>
+</catalogo>

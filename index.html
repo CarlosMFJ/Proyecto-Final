@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carlos Barber Shop | Inicio</title>
+  <meta name="description" content="Carlos Barber Shop: cortes clásicos y modernos, afeitado a navaja y arreglo de barba en el corazón de la ciudad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="franja-poste" aria-hidden="true"></div>
+
+  <header class="encabezado">
+    <nav class="barra-nav" aria-label="Navegación principal">
+      <a href="index.html" class="logo">
+        <span class="icono-navaja" aria-hidden="true">&#9986;</span>
+        Carlos <span>Barber</span> Shop
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">&#9776;</button>
+      <ul class="nav-lista">
+        <li><a href="index.html" aria-current="page">Inicio</a></li>
+        <li><a href="about.html">Nosotros</a></li>
+        <li><a href="catalog.html">Catálogo</a></li>
+        <li><a href="contact.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Estilo, tradición y buena navaja</h1>
+      <p>Cortes clásicos y modernos hechos por barberos que aman el oficio. Reserva tu cita y siéntete como nuevo.</p>
+      <a href="contact.html" class="boton">Reservar una cita</a>
+      <a href="catalog.html" class="boton boton-borde">Ver catálogo</a>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-servicios">
+      <h2 id="titulo-servicios" class="titulo-seccion">Nuestros servicios</h2>
+      <p class="subtitulo-seccion">Un vistazo rápido a lo que hacemos mejor</p>
+
+      <div class="grid-servicios">
+        <article class="tarjeta">
+          <h3>Corte Clásico</h3>
+          <p>Corte a tijera y máquina, incluye lavado y toalla caliente.</p>
+          <span class="precio">Desde RD$ 350</span>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Corte Fade</h3>
+          <p>Degradado moderno con acabado a navaja en el contorno.</p>
+          <span class="precio">Desde RD$ 400</span>
+        </article>
+
+        <article class="tarjeta">
+          <h3>Afeitado con Navaja</h3>
+          <p>Afeitado clásico con toalla caliente y espuma tradicional.</p>
+          <span class="precio">Desde RD$ 300</span>
+        </article>
+      </div>
+
+      <p style="text-align:center; margin-top:2rem;">
+        <a href="catalog.html" class="boton">Ver catálogo completo</a>
+      </p>
+    </section>
+
+    <section class="seccion seccion-alterna" aria-labelledby="titulo-nosotros">
+      <div class="flex-dos-columnas">
+        <div>
+          <h2 id="titulo-nosotros" class="titulo-seccion" style="text-align:left;">Sobre nosotros</h2>
+          <p>
+            Desde el barrio para el barrio: Carlos Barber Shop nació en 2016 como un pequeño local
+            de dos sillas. Hoy somos un equipo de barberos que sigue creyendo en el corte
+            hecho con calma, buena conversación y respeto por la técnica tradicional.
+          </p>
+          <a href="about.html" class="boton">Conócenos más</a>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1521490878406-a2792bf8bacf?auto=format&fit=crop&w=700&q=60"
+               alt="Barbero cortando el cabello a un cliente en el interior de la barbería">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <div class="redes">
+      <a href="#" aria-label="Instagram de la barbería">IG</a>
+      <a href="#" aria-label="Facebook de la barbería">FB</a>
+      <a href="#" aria-label="WhatsApp de la barbería">WA</a>
+    </div>
+    <p>&copy; 2026 Carlos Barber Shop — Proyecto académico de Carlos Marcelino Feliz Jimenez.</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
